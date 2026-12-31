@@ -16,4 +16,4 @@ Open the notebook in Google Colab and choose Runtime > Restart session and run a
 
 ## Credits
 Lab template: IBM Skills Network.
-Solution code adapted from: [GitHub repo link]. I fixed the revenue cleaning and graph code with help from Claude (AI).
+I fixed the revenue cleaning and graph code with help from Claude (AI).
